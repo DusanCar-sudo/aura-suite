@@ -1,0 +1,53 @@
+AURA SUITE — GET STARTED WITH FREE API KEYS
+===========================================
+
+Aura Suite ships with ZERO hardcoded API keys or personal configuration.
+Your keys belong only to you and are saved locally at:
+  %USERPROFILE%\.aura\.env
+
+Run "aura-setup" from a terminal (or the Start Menu shortcut
+"Aura Suite API Setup") to enter your keys interactively.
+
+RECOMMENDED FREE API KEYS
+-------------------------
+
+1. OpenRouter (free models, one key for many providers)
+   - Sign in & create a key: https://openrouter.ai/keys
+   - Paste into: OPENROUTER_API_KEY
+   - Tip: OpenRouter offers rotating free models (filter by "free"
+     on https://openrouter.ai/models).
+
+2. Kilo Code (free coding tier)
+   - Sign in & get your key/token: https://app.kilocode.ai
+   - Paste into: KILOCODE_API_KEY
+
+3. NVIDIA NIM (free API credits for Llama, DeepSeek, Qwen, Mistral & more)
+   - Sign in & generate a key: https://build.nvidia.com
+   - Pick any model -> "Get API Key"
+   - Paste into: NVIDIA_API_KEY
+
+OPTIONAL VOICE & DICTATION KEYS
+-------------------------------
+
+4. Groq (very fast Whisper dictation & voice LLM)
+   - Sign in & create a key: https://console.groq.com/keys
+   - Paste into: GROQ_API_KEY
+
+5. ElevenLabs (high-quality TTS & Scribe STT)
+   - https://elevenlabs.io/app/settings/api-keys
+   - Paste into: ELEVENLABS_API_KEY
+
+6. Deepgram (Aura Voice live conversational agent)
+   - https://console.deepgram.com
+   - Paste into: DEEPGRAM_API_KEY
+
+QUICK COMMANDS AFTER INSTALL
+----------------------------
+  aura-setup           Configure or update your API keys
+  aura                 Launch Aura CLI coding agent
+  webaura              Launch Aura Web Client (browser)
+  opone                Launch Aura OP One minimal client
+  aura-dictate         Record mic, transcribe, copy to clipboard
+  aura-dictate -Paste  Transcribe and paste into the active window
+  aura-voice-business  Start local live voice portal on port 7440
+  aura-install-addon   Install future Aura .zip or .exe add-on bundles
